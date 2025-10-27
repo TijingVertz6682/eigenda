@@ -39,3 +39,17 @@ We welcome all contributions! There are many ways to contribute to the project, 
 - [EigenLayer/EigenDA forum](https://forum.eigenlayer.xyz/c/eigenda/9)
 - [Email](mailto:eigenda-support@eigenlabs.org)
 - [Follow us on X](https://x.com/eigen_da)
+
+## Research Notes (Community Contribution)
+
+This repository implements the EigenDA data availability layer,
+which provides scalable, verifiable data storage for L2 systems such as MegaETH.
+
+This note was added to help researchers understand where to start exploring:
+- `/core` – core serialization logic
+- `/disperser` – blob distribution pipeline
+- `/retriever` – data access layer
+
+Sources:
+- https://www.megaeth.com/research
+- https://docs.eigenlayer.xyz
